@@ -1,0 +1,179 @@
+<html>
+
+<head>
+  <title>Magazine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+    }
+
+    .note {
+      background-color: yellow;
+      color: black;
+      text-align: center;
+    }
+
+    header {
+      background-color: rgb(238, 154, 115);
+      color: white;
+      text-align: center;
+    }
+
+    nav {
+      background-color: rgb(14, 1, 11);
+      color: white;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+    }
+
+    .section {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: row;
+      justify-content:center;
+      background-color:whitesmoke;
+      gap:20px;
+    }
+    .side-right{
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      background-color:white ;
+      width:300px;
+      gap:20px;
+    }
+    .side-left{
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      background-color:white;
+      width:300px;
+      gap:20px;
+    }
+    #photo{
+       width:300px;
+       border-radius: 20px;
+    }
+    .main{
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      background-color:white;
+      width:700px;
+      gap:20px;
+
+    }
+    #mphoto{
+        width:600px;
+        border-radius: 20px;
+    }
+    footer{
+      background-color: black;
+      color: white;
+      height: 50px;
+      display:flex;
+      justify-content: center;
+      padding-top: 25px;
+    }
+    @media screen and (max-width:400px)
+    {
+      nav ul{
+        flex-direction: column;
+      }
+      .section{
+        flex-direction: column;
+      }
+      #photo{
+        flex-direction: column;
+        width:100%
+      }
+      #mphoto{
+        flex-direction: column;
+        width:100%
+      }
+      .side-left{
+        flex-direction: column;
+      }
+      .side-right{
+        flex-direction: column;
+      }
+      .main{
+        flex-direction: column;
+      }
+      footer{
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="note">
+    <h3>News and magazine</h3>
+  </div>
+  <header>
+    <h2> Explore the world!</h2>
+    <p>knowledge about anything and everything</p>
+  </header>
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>Contact</li>
+      <li>view</li>
+      <li>message</li>
+    </ul>
+  </nav>
+  <div class="section">
+    <div class="side-right">
+      <img src="beach.jpg" id="photo">
+      <p> That’s Bali Experience in a nutshell. Our premium Bali group tour will have you seeing, tasting and
+      experiencing the very best this Island has to offer, all whilst sleeping in luxury beachside resorts and hotels
+      with views to die for</p>
+        
+      <img src="model.jpg" id="photo">
+      <p>Erika was a model and 'casting director' in the early 2000's. Later, Erika ran an evangelical Ministry in
+      Romania that contracted with US military and fostered children for adoption. This organization was based in
+      the same area in Romania where trafficking is rampant.</p>
+            
+      <img src="ai.jpg" id="photo">
+      <p>Artificial intelligence (AI) is the capability of computational systems to perform tasks typically
+      associated with human intelligence, such as learning, reasoning, problem-solving, perception, and</p>
+    </div>
+    <div class="main">
+        <img src="dragon.jpg" id="mphoto">
+        <p>Dragan is a South Slavic masculine given name derived from the element drag meaning "dear, beloved". It is
+          common in Serbia, Croatia, Bosnia and Herzegovina, Bulgaria and Macedonia.</p>
+      
+        <img src="dog.jpg" id="mphoto">
+        <p>A free-ranging dog is a dog that is not confined to a yard or house. [1][2] Free-ranging dogs include
+        street dogs, village dogs, stray dogs, feral dogs, etc., and may be owned or unowned.</p>
+
+    </div>
+  
+    <div class="side-left">
+
+          <img src="flight.jpg" id="photo">
+          <p>Explore and compare cheap flights to anywhere with Google Flights. Find your next flight, track price
+          changes to get the best deals, and book your ticket.</p>
+          
+          <img src="flower.jpg" id="photo">
+          <p>Erika was a model and 'casting director' in the early 2000's. Later, Erika ran an evangelical Ministry in
+          Romania that contracted with US military and fostered children for adoption. This organization was based in
+          the same area in Romania where trafficking is rampant.</p>
+        
+            
+          <img src="baby.webp" id="photo">
+          <p>Artificial intelligence (AI) is the capability of computational systems to perform tasks typically
+          associated with human intelligence, such as learning, reasoning, problem-solving, perception, and</p>
+    </div>
+  </div>
+  <footer>
+    <p>Review the page!!!!!</p>
+  </footer>
+</body>
+</html>
